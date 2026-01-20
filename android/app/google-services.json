@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "602614384898",
+    "project_id": "mypal-af8c1",
+    "storage_bucket": "mypal-af8c1.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602614384898:android:9b9d30c94c20fb629fda1b",
+        "android_client_info": {
+          "package_name": "com.mypal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq3AunjfW2HyXLSqMn-xnox5N1etmmoPE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
